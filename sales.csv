@@ -1,0 +1,511 @@
+order_id,order_date,status,category,customer_id,quantity,unit_price
+1001,2026-01-02,Concluido ,Eletronicos,C132,3,900.0
+1002,2026-01-02,cancelado,Livros,C010,1,70.0
+1003,2026-01-02,cancelado,Moda,C060,4,180.0
+1004,2026-01-02,concluido,Casa,C069,1,150.0
+1005,2026-01-03,concluido,Casa,C120,1,150.0
+1006,2026-01-03,paid,Livros,C020,1,45.0
+1007,2026-01-05,concluido,Eletronicos,C066,2,350.0
+1008,2026-01-05,paid,Moda,C023,3,90.0
+1009,2026-01-06,concluido,Eletronicos,C119,2,350.0
+1010,2026-01-06,concluido,Eletronicos,C095,1,900.0
+1011,2026-01-08,concluido,Moda,C075,1,90.0
+1012,2026-01-09,paid,Livros,C059,4,45.0
+1013,2026-01-11,concluido,Moda,C023,4,40.0
+1014,2026-01-12,concluido,Livros,C139,4,70.0
+1015,2026-01-13,concluido,Moda,C098,1,90.0
+1016,2026-01-14,concluido,Livros,C048,4,45.0
+1017,2026-01-14,concluido,Moda,C063,3,90.0
+1018,2026-01-15,Concluido ,Eletronicos,C109,3,120.0
+1019,2026-01-16,concluido,Livros,C108,1,45.0
+1020,2026-01-16,paid,Casa,C070,4,150.0
+1021,2026-01-16,paid,Moda,C046,2,90.0
+1022,2026-01-17,concluido,Casa,C099,1,35.0
+1023,2026-01-18,concluido,Eletronicos,C099,1,350.0
+1024,2026-01-19,Concluido ,Livros,C090,2,25.0
+1025,2026-01-19,concluido,Livros,C011,1,45.0
+1026,2026-01-19,concluido,Moda,C071,2,90.0
+1027,2026-01-20,cancelado,Casa,C093,2,35.0
+1028,2026-01-20,cancelado,Livros,C143,4,70.0
+1029,2026-01-20,paid,Moda,C079,1,40.0
+1030,2026-01-21,concluido,Casa,C052,3,150.0
+1031,2026-01-21,Concluido ,Casa,C084,4,150.0
+1032,2026-01-23,Concluido ,Eletronicos,C027,4,120.0
+1033,2026-01-25,concluido,Eletronicos,C014,4,350.0
+1034,2026-01-26,Concluido ,Moda,C102,1,40.0
+1035,2026-01-27,concluido,Livros,C148,4,25.0
+1036,2026-01-31,concluido,Eletronicos,C127,4,900.0
+1037,2026-02-01,concluido,Livros,C088,2,70.0
+1038,2026-02-01,concluido,Livros,C007,2,25.0
+1039,2026-02-01,concluido,Casa,C149,3,35.0
+1040,2026-02-02,paid,Moda,C068,2,40.0
+1041,2026-02-02,cancelado,Eletronicos,C044,2,350.0
+1042,2026-02-03,concluido,Livros,C134,4,25.0
+1043,2026-02-03,paid,Moda,C112,4,40.0
+1044,2026-02-04,cancelado,Casa,C113,2,80.0
+1045,2026-02-04,concluido,Eletronicos,C042,4,120.0
+1046,2026-02-04,concluido,Livros,C149,2,70.0
+1047,2026-02-04,concluido,Casa,C068,4,150.0
+1048,2026-02-04,concluido,Livros,C080,3,70.0
+1049,2026-02-06,paid,Moda,C113,2,40.0
+1050,2026-02-06,concluido,Livros,C099,1,70.0
+1051,2026-02-07,concluido,Livros,C026,3,70.0
+1052,2026-02-08,concluido,Eletronicos,C046,2,120.0
+1053,2026-02-08,concluido,Casa,C055,1,150.0
+1054,2026-02-08,cancelado,Casa,C143,1,80.0
+1055,2026-02-10,concluido,Casa,C108,4,150.0
+1056,2026-02-11,concluido,Eletronicos,C055,1,350.0
+1057,2026-02-11,concluido,Moda,C111,4,180.0
+1058,2026-02-12,concluido,Eletronicos,C111,4,120.0
+1059,2026-02-12,concluido,Moda,C060,1,90.0
+1060,2026-02-13,concluido,Moda,C061,3,40.0
+1061,2026-02-13,concluido,Livros,C135,3,25.0
+1062,2026-02-13,concluido,Moda,C085,2,40.0
+1063,2026-02-13,paid,Casa,C023,3,80.0
+1064,2026-02-14,Concluido ,Livros,C108,2,25.0
+1065,2026-02-14,Concluido ,Casa,C089,2,150.0
+1066,2026-02-15,Concluido ,Casa,C077,2,80.0
+1067,2026-02-16,paid,Livros,C109,4,70.0
+1068,2026-02-17,concluido,Casa,C137,3,150.0
+1069,2026-02-17,concluido,Eletronicos,C050,2,120.0
+1070,2026-02-18,concluido,Casa,C063,4,35.0
+1071,2026-02-18,concluido,Livros,C029,4,45.0
+1072,2026-02-18,paid,Eletronicos,C098,4,350.0
+1073,2026-02-19,concluido,Casa,C061,3,35.0
+1074,2026-02-20,paid,Eletronicos,C052,2,900.0
+1075,2026-02-20,paid,Moda,C105,4,90.0
+1076,2026-02-20,concluido,Casa,C062,2,150.0
+1077,2026-02-20,cancelado,Casa,C070,2,35.0
+1078,2026-02-22,concluido,Eletronicos,C067,2,900.0
+1079,2026-02-22,paid,Moda,C039,4,40.0
+1080,2026-02-22,concluido,Moda,C019,3,90.0
+1081,2026-02-23,concluido,Livros,C125,2,45.0
+1082,2026-02-23,concluido,Casa,C014,2,150.0
+1083,2026-02-23,concluido,Eletronicos,C049,2,120.0
+1084,2026-02-24,concluido,Livros,C101,3,25.0
+1085,2026-02-25,cancelado,Moda,C020,2,90.0
+1086,2026-02-25,Concluido ,Moda,C099,3,90.0
+1087,2026-02-26,concluido,Eletronicos,C110,2,120.0
+1088,2026-02-26,concluido,Casa,C100,2,35.0
+1089,2026-02-26,concluido,Livros,C046,4,25.0
+1090,2026-02-27,concluido,Livros,C003,2,45.0
+1091,2026-02-27,cancelado,Casa,C134,1,80.0
+1092,2026-03-02,concluido,Livros,C049,2,45.0
+1093,2026-03-02,concluido,Livros,C121,3,70.0
+1094,2026-03-03,concluido,Casa,C030,1,35.0
+1095,2026-03-03,concluido,Livros,C025,2,70.0
+1096,2026-03-04,concluido,Casa,C117,1,150.0
+1097,2026-03-05,Concluido ,Eletronicos,C141,3,120.0
+1098,2026-03-05,Concluido ,Moda,C130,3,40.0
+1099,2026-03-06,cancelado,Moda,C113,4,40.0
+1100,2026-03-06,Concluido ,Eletronicos,C038,2,120.0
+1101,2026-03-08,concluido,Livros,C137,4,45.0
+1102,2026-03-08,paid,Eletronicos,C101,1,120.0
+1103,2026-03-08,cancelado,Livros,C026,4,25.0
+1104,2026-03-11,Concluido ,Eletronicos,C020,3,350.0
+1105,2026-03-12,cancelado,Livros,C131,4,70.0
+1106,2026-03-12,paid,Livros,C042,4,25.0
+1107,2026-03-13,paid,Livros,C115,3,70.0
+1108,2026-03-14,concluido,Moda,C021,2,90.0
+1109,2026-03-15,Concluido ,Casa,C043,3,150.0
+1110,2026-03-15,concluido,Moda,C043,4,40.0
+1111,2026-03-15,concluido,Casa,C043,4,80.0
+1112,2026-03-17,Concluido ,Livros,C102,4,70.0
+1113,2026-03-21,cancelado,Moda,C138,1,40.0
+1114,2026-03-21,cancelado,Casa,C137,3,150.0
+1115,2026-03-24,concluido,Moda,C112,1,90.0
+1116,2026-03-25,Concluido ,Moda,C031,3,90.0
+1117,2026-03-26,Concluido ,Eletronicos,C145,4,350.0
+1118,2026-03-27,concluido,Eletronicos,C082,1,350.0
+1119,2026-03-27,concluido,Eletronicos,C082,3,120.0
+1120,2026-03-28,concluido,Eletronicos,C106,4,900.0
+1121,2026-03-28,paid,Casa,C116,4,80.0
+1122,2026-03-28,concluido,Moda,C143,2,180.0
+1123,2026-03-29,cancelado,Moda,C088,1,90.0
+1124,2026-03-29,concluido,Casa,C092,4,80.0
+1125,2026-03-31,cancelado,Livros,C112,4,45.0
+1126,2026-03-31,concluido,Moda,C039,3,180.0
+1127,2026-03-31,paid,Eletronicos,C047,4,900.0
+1128,2026-04-01,concluido,Livros,C094,1,70.0
+1129,2026-04-01,concluido,Moda,C010,3,90.0
+1130,2026-04-01,paid,Moda,C049,1,180.0
+1131,2026-04-01,cancelado,Moda,C108,4,90.0
+1132,2026-04-03,paid,Moda,C147,3,90.0
+1133,2026-04-03,concluido,Eletronicos,C078,4,900.0
+1134,2026-04-04,concluido,Moda,C060,3,40.0
+1135,2026-04-07,concluido,Livros,C067,1,70.0
+1136,2026-04-08,concluido,Casa,C103,1,35.0
+1137,2026-04-09,Concluido ,Moda,C082,2,90.0
+1138,2026-04-09,Concluido ,Eletronicos,C004,3,350.0
+1139,2026-04-09,paid,Casa,C081,1,80.0
+1140,2026-04-10,paid,Casa,C061,4,80.0
+1141,2026-04-12,Concluido ,Livros,C106,1,45.0
+1142,2026-04-13,paid,Eletronicos,C132,2,350.0
+1143,2026-04-14,concluido,Casa,C145,1,80.0
+1144,2026-04-14,concluido,Casa,C092,2,80.0
+1145,2026-04-15,Concluido ,Livros,C055,2,70.0
+1146,2026-04-15,paid,Livros,C067,1,45.0
+1147,2026-04-16,concluido,Eletronicos,C027,3,350.0
+1148,2026-04-18,concluido,Eletronicos,C141,4,900.0
+1149,2026-04-19,Concluido ,Livros,C128,4,70.0
+1150,2026-04-19,concluido,Eletronicos,C129,2,120.0
+1151,2026-04-20,concluido,Livros,C050,4,70.0
+1152,2026-04-20,cancelado,Casa,C049,4,35.0
+1153,2026-04-21,Concluido ,Livros,C129,4,25.0
+1154,2026-04-23,concluido,Casa,C082,2,150.0
+1155,2026-04-24,paid,Casa,C106,4,35.0
+1156,2026-04-25,concluido,Moda,C074,3,180.0
+1157,2026-04-25,paid,Eletronicos,C067,1,900.0
+1158,2026-04-26,concluido,Moda,C095,2,180.0
+1159,2026-04-26,concluido,Moda,C122,3,180.0
+1160,2026-04-26,concluido,Livros,C051,1,70.0
+1161,2026-04-27,concluido,Livros,C122,2,25.0
+1162,2026-04-27,cancelado,Moda,C037,4,180.0
+1163,2026-04-28,concluido,Casa,C061,1,35.0
+1164,2026-04-30,concluido,Casa,C137,2,35.0
+1165,2026-04-30,concluido,Casa,C144,1,35.0
+1166,2026-05-02,Concluido ,Livros,C139,3,45.0
+1167,2026-05-04,paid,Casa,C048,1,150.0
+1168,2026-05-05,cancelado,Eletronicos,C127,4,120.0
+1169,2026-05-08,concluido,Casa,C141,1,150.0
+1170,2026-05-11,concluido,Eletronicos,C147,4,350.0
+1171,2026-05-12,concluido,Eletronicos,C004,4,350.0
+1172,2026-05-12,concluido,Eletronicos,C112,4,900.0
+1173,2026-05-13,cancelado,Livros,C150,4,45.0
+1174,2026-05-14,Concluido ,Moda,C115,1,90.0
+1175,2026-05-14,concluido,Moda,C035,4,180.0
+1176,2026-05-16,concluido,Casa,C115,3,80.0
+1177,2026-05-16,cancelado,Moda,C016,4,90.0
+1178,2026-05-17,concluido,Eletronicos,C073,4,120.0
+1179,2026-05-18,concluido,Livros,C094,3,25.0
+1180,2026-05-19,concluido,Moda,C069,2,40.0
+1181,2026-05-20,concluido,Livros,C105,1,25.0
+1182,2026-05-21,concluido,Eletronicos,C037,1,120.0
+1183,2026-05-23,concluido,Casa,C091,2,150.0
+1184,2026-05-24,concluido,Moda,C097,4,40.0
+1185,2026-05-26,Concluido ,Casa,C096,3,80.0
+1186,2026-05-28,concluido,Casa,C044,2,150.0
+1187,2026-05-28,concluido,Eletronicos,C046,1,900.0
+1188,2026-05-29,cancelado,Casa,C039,3,80.0
+1189,2026-05-29,paid,Eletronicos,C070,3,120.0
+1190,2026-05-30,concluido,Casa,C088,4,150.0
+1191,2026-05-30,concluido,Moda,C055,3,40.0
+1192,2026-06-01,cancelado,Moda,C062,3,180.0
+1193,2026-06-01,concluido,Moda,C043,4,180.0
+1194,2026-06-02,concluido,Casa,C033,2,35.0
+1195,2026-06-02,cancelado,Livros,C099,4,70.0
+1196,2026-06-02,concluido,Eletronicos,C123,2,120.0
+1197,2026-06-04,Concluido ,Casa,C044,1,35.0
+1198,2026-06-05,concluido,Eletronicos,C130,2,900.0
+1199,2026-06-06,Concluido ,Casa,C086,1,150.0
+1200,2026-06-06,concluido,Livros,C026,1,25.0
+1201,2026-06-07,concluido,Casa,C055,4,150.0
+1202,2026-06-07,concluido,Livros,C002,4,70.0
+1203,2026-06-07,concluido,Casa,C006,1,150.0
+1204,2026-06-09,paid,Moda,C051,4,40.0
+1205,2026-06-11,concluido,Casa,C069,1,35.0
+1206,2026-06-11,concluido,Casa,C120,2,150.0
+1207,2026-06-12,paid,Livros,C021,3,70.0
+1208,2026-06-12,paid,Livros,C126,2,70.0
+1209,2026-06-12,concluido,Casa,C036,3,80.0
+1210,2026-06-13,concluido,Livros,C021,4,25.0
+1211,2026-06-14,cancelado,Casa,C105,1,150.0
+1212,2026-06-15,Concluido ,Moda,C117,1,40.0
+1213,2026-06-15,paid,Livros,C091,4,45.0
+1214,2026-06-15,cancelado,Casa,C018,3,150.0
+1215,2026-06-16,paid,Moda,C018,3,90.0
+1216,2026-06-16,concluido,Casa,C059,2,35.0
+1217,2026-06-16,concluido,Eletronicos,C068,2,120.0
+1218,2026-06-17,concluido,Eletronicos,C150,3,350.0
+1219,2026-06-17,Concluido ,Casa,C043,3,150.0
+1220,2026-06-18,cancelado,Livros,C029,1,45.0
+1221,2026-06-18,concluido,Eletronicos,C142,3,900.0
+1222,2026-06-19,concluido,Casa,C024,3,35.0
+1223,2026-06-22,concluido,Moda,C004,1,180.0
+1224,2026-06-22,cancelado,Eletronicos,C064,2,900.0
+1225,2026-06-23,concluido,Moda,C061,4,90.0
+1226,2026-06-23,concluido,Casa,C093,3,150.0
+1227,2026-06-23,concluido,Livros,C132,1,45.0
+1228,2026-06-23,concluido,Moda,C140,1,90.0
+1229,2026-06-24,concluido,Moda,C044,3,180.0
+1230,2026-06-24,concluido,Eletronicos,C148,2,900.0
+1231,2026-06-25,concluido,Casa,C095,4,150.0
+1232,2026-06-27,concluido,Livros,C011,3,25.0
+1233,2026-06-28,concluido,Eletronicos,C141,4,900.0
+1234,2026-06-29,concluido,Livros,C021,1,25.0
+1235,2026-06-29,concluido,Casa,C089,2,80.0
+1236,2026-07-03,Concluido ,Moda,C119,1,90.0
+1237,2026-07-03,concluido,Moda,C038,3,90.0
+1238,2026-07-03,concluido,Casa,C041,1,150.0
+1239,2026-07-03,concluido,Casa,C072,2,150.0
+1240,2026-07-05,concluido,Moda,C133,2,40.0
+1241,2026-07-05,concluido,Eletronicos,C034,1,120.0
+1242,2026-07-06,concluido,Moda,C100,1,40.0
+1243,2026-07-07,paid,Eletronicos,C068,3,900.0
+1244,2026-07-07,concluido,Moda,C017,4,90.0
+1245,2026-07-07,concluido,Moda,C107,1,180.0
+1246,2026-07-08,concluido,Eletronicos,C125,2,900.0
+1247,2026-07-09,concluido,Livros,C087,1,70.0
+1248,2026-07-10,concluido,Casa,C027,4,35.0
+1249,2026-07-10,paid,Livros,C024,2,25.0
+1250,2026-07-10,paid,Eletronicos,C064,4,350.0
+1251,2026-07-10,concluido,Eletronicos,C076,1,350.0
+1252,2026-07-11,concluido,Casa,C083,1,150.0
+1253,2026-07-12,concluido,Eletronicos,C037,3,120.0
+1254,2026-07-13,concluido,Casa,C076,3,80.0
+1255,2026-07-13,Concluido ,Moda,C045,4,40.0
+1256,2026-07-13,concluido,Eletronicos,C103,4,120.0
+1257,2026-07-14,concluido,Moda,C120,4,40.0
+1258,2026-07-15,cancelado,Eletronicos,C098,3,120.0
+1259,2026-07-15,concluido,Eletronicos,C001,2,350.0
+1260,2026-07-15,concluido,Moda,C149,2,90.0
+1261,2026-07-16,Concluido ,Livros,C004,1,45.0
+1262,2026-07-16,concluido,Eletronicos,C150,2,350.0
+1263,2026-07-17,concluido,Casa,C005,2,150.0
+1264,2026-07-17,concluido,Livros,C078,1,70.0
+1265,2026-07-18,cancelado,Livros,C016,1,45.0
+1266,2026-07-18,concluido,Moda,C015,3,90.0
+1267,2026-07-19,concluido,Casa,C103,2,150.0
+1268,2026-07-19,concluido,Casa,C110,4,150.0
+1269,2026-07-19,concluido,Moda,C018,2,40.0
+1270,2026-07-21,Concluido ,Moda,C147,4,180.0
+1271,2026-07-21,concluido,Casa,C049,3,35.0
+1272,2026-07-22,concluido,Eletronicos,C048,1,350.0
+1273,2026-07-25,concluido,Eletronicos,C045,1,350.0
+1274,2026-07-25,paid,Livros,C070,3,45.0
+1275,2026-07-27,concluido,Casa,C027,3,35.0
+1276,2026-07-28,paid,Casa,C064,2,150.0
+1277,2026-07-28,Concluido ,Casa,C032,3,35.0
+1278,2026-07-28,concluido,Livros,C008,4,25.0
+1279,2026-07-30,paid,Eletronicos,C056,2,900.0
+1280,2026-07-30,paid,Eletronicos,C101,1,900.0
+1281,2026-07-30,concluido,Casa,C115,2,35.0
+1282,2026-07-31,cancelado,Casa,C054,4,150.0
+1283,2026-08-02,concluido,Moda,C049,4,180.0
+1284,2026-08-03,Concluido ,Casa,C119,4,35.0
+1285,2026-08-03,cancelado,Casa,C103,4,80.0
+1286,2026-08-03,concluido,Livros,C125,1,45.0
+1287,2026-08-03,paid,Eletronicos,C136,2,120.0
+1288,2026-08-04,concluido,Moda,C124,1,40.0
+1289,2026-08-04,paid,Moda,C141,1,40.0
+1290,2026-08-05,Concluido ,Casa,C063,4,35.0
+1291,2026-08-05,concluido,Livros,C060,4,45.0
+1292,2026-08-06,concluido,Casa,C049,1,80.0
+1293,2026-08-06,concluido,Livros,C036,3,25.0
+1294,2026-08-07,concluido,Casa,C113,3,35.0
+1295,2026-08-07,concluido,Moda,C108,1,40.0
+1296,2026-08-08,concluido,Moda,C121,4,180.0
+1297,2026-08-09,concluido,Livros,C026,4,25.0
+1298,2026-08-11,concluido,Casa,C074,3,150.0
+1299,2026-08-11,Concluido ,Casa,C034,3,80.0
+1300,2026-08-12,Concluido ,Eletronicos,C134,2,900.0
+1301,2026-08-12,Concluido ,Casa,C041,4,80.0
+1302,2026-08-12,concluido,Livros,C022,2,25.0
+1303,2026-08-13,cancelado,Eletronicos,C086,4,350.0
+1304,2026-08-13,concluido,Livros,C132,1,25.0
+1305,2026-08-13,concluido,Moda,C138,1,40.0
+1306,2026-08-13,concluido,Eletronicos,C015,4,120.0
+1307,2026-08-15,Concluido ,Casa,C049,2,35.0
+1308,2026-08-15,concluido,Moda,C024,2,40.0
+1309,2026-08-16,concluido,Casa,C047,4,35.0
+1310,2026-08-17,cancelado,Eletronicos,C081,1,900.0
+1311,2026-08-18,concluido,Moda,C043,3,90.0
+1312,2026-08-19,concluido,Moda,C011,2,90.0
+1313,2026-08-19,cancelado,Eletronicos,C077,1,900.0
+1314,2026-08-20,concluido,Casa,C008,4,35.0
+1315,2026-08-20,concluido,Eletronicos,C035,1,350.0
+1316,2026-08-20,cancelado,Moda,C001,1,180.0
+1317,2026-08-20,cancelado,Moda,C014,3,90.0
+1318,2026-08-21,concluido,Moda,C066,4,90.0
+1319,2026-08-22,Concluido ,Livros,C128,1,25.0
+1320,2026-08-22,concluido,Livros,C117,3,25.0
+1321,2026-08-24,concluido,Casa,C015,3,35.0
+1322,2026-08-25,concluido,Eletronicos,C006,4,120.0
+1323,2026-08-25,concluido,Moda,C051,1,180.0
+1324,2026-08-26,Concluido ,Livros,C098,4,45.0
+1325,2026-08-26,paid,Livros,C113,3,45.0
+1326,2026-08-26,concluido,Eletronicos,C124,4,900.0
+1327,2026-08-26,concluido,Eletronicos,C052,2,120.0
+1328,2026-08-27,concluido,Eletronicos,C026,4,120.0
+1329,2026-08-28,paid,Eletronicos,C004,3,350.0
+1330,2026-08-31,concluido,Moda,C023,1,180.0
+1331,2026-08-31,Concluido ,Moda,C010,4,90.0
+1332,2026-09-01,concluido,Casa,C130,4,150.0
+1333,2026-09-02,concluido,Casa,C041,2,35.0
+1334,2026-09-02,Concluido ,Livros,C124,3,70.0
+1335,2026-09-05,Concluido ,Casa,C083,2,35.0
+1336,2026-09-05,concluido,Livros,C081,3,25.0
+1337,2026-09-05,paid,Livros,C069,4,45.0
+1338,2026-09-07,cancelado,Casa,C123,4,35.0
+1339,2026-09-07,concluido,Eletronicos,C007,1,900.0
+1340,2026-09-07,concluido,Livros,C014,4,70.0
+1341,2026-09-07,concluido,Moda,C064,2,90.0
+1342,2026-09-08,paid,Casa,C060,3,35.0
+1343,2026-09-09,concluido,Moda,C082,4,40.0
+1344,2026-09-10,concluido,Moda,C111,2,90.0
+1345,2026-09-11,concluido,Livros,C089,2,45.0
+1346,2026-09-12,cancelado,Casa,C039,2,150.0
+1347,2026-09-12,concluido,Livros,C050,4,45.0
+1348,2026-09-13,Concluido ,Livros,C113,2,25.0
+1349,2026-09-16,concluido,Eletronicos,C031,2,120.0
+1350,2026-09-16,cancelado,Eletronicos,C076,2,900.0
+1351,2026-09-16,concluido,Moda,C081,1,40.0
+1352,2026-09-19,concluido,Eletronicos,C113,2,900.0
+1353,2026-09-20,paid,Casa,C108,1,35.0
+1354,2026-09-20,cancelado,Casa,C070,1,150.0
+1355,2026-09-21,concluido,Livros,C047,3,70.0
+1356,2026-09-21,concluido,Livros,C056,1,45.0
+1357,2026-09-22,Concluido ,Eletronicos,C062,3,120.0
+1358,2026-09-22,paid,Livros,C033,4,70.0
+1359,2026-09-23,concluido,Eletronicos,C094,3,120.0
+1360,2026-09-23,concluido,Moda,C032,2,90.0
+1361,2026-09-23,Concluido ,Livros,C098,1,70.0
+1362,2026-09-25,Concluido ,Livros,C113,4,70.0
+1363,2026-09-25,paid,Eletronicos,C145,4,120.0
+1364,2026-09-25,concluido,Livros,C018,3,70.0
+1365,2026-09-26,concluido,Eletronicos,C114,1,120.0
+1366,2026-09-26,cancelado,Moda,C013,1,180.0
+1367,2026-09-26,paid,Casa,C051,2,80.0
+1368,2026-09-26,paid,Casa,C027,1,35.0
+1369,2026-09-27,concluido,Eletronicos,C025,4,350.0
+1370,2026-09-29,concluido,Livros,C027,1,25.0
+1371,2026-09-29,Concluido ,Casa,C007,2,150.0
+1372,2026-09-30,concluido,Moda,C124,4,40.0
+1373,2026-10-05,cancelado,Casa,C010,4,35.0
+1374,2026-10-06,concluido,Casa,C060,1,80.0
+1375,2026-10-06,Concluido ,Livros,C105,2,70.0
+1376,2026-10-08,cancelado,Eletronicos,C149,3,350.0
+1377,2026-10-08,concluido,Moda,C129,3,90.0
+1378,2026-10-09,concluido,Moda,C021,4,90.0
+1379,2026-10-09,Concluido ,Casa,C149,4,150.0
+1380,2026-10-10,concluido,Casa,C099,4,80.0
+1381,2026-10-11,concluido,Eletronicos,C027,1,900.0
+1382,2026-10-11,Concluido ,Livros,C068,1,70.0
+1383,2026-10-11,cancelado,Livros,C138,3,70.0
+1384,2026-10-12,concluido,Eletronicos,C059,1,900.0
+1385,2026-10-12,concluido,Eletronicos,C028,2,900.0
+1386,2026-10-12,concluido,Eletronicos,C132,1,120.0
+1387,2026-10-13,concluido,Eletronicos,C143,4,900.0
+1388,2026-10-13,concluido,Livros,C147,1,70.0
+1389,2026-10-13,concluido,Livros,C144,1,25.0
+1390,2026-10-14,Concluido ,Eletronicos,C131,1,900.0
+1391,2026-10-14,concluido,Moda,C069,1,40.0
+1392,2026-10-16,cancelado,Eletronicos,C029,3,350.0
+1393,2026-10-16,concluido,Casa,C093,2,150.0
+1394,2026-10-17,concluido,Moda,C034,4,40.0
+1395,2026-10-17,paid,Moda,C071,2,90.0
+1396,2026-10-18,cancelado,Livros,C099,3,70.0
+1397,2026-10-19,concluido,Eletronicos,C142,3,350.0
+1398,2026-10-19,concluido,Eletronicos,C044,3,900.0
+1399,2026-10-19,concluido,Casa,C038,4,35.0
+1400,2026-10-19,concluido,Casa,C111,1,150.0
+1401,2026-10-19,concluido,Livros,C001,3,70.0
+1402,2026-10-20,concluido,Livros,C085,4,70.0
+1403,2026-10-20,concluido,Casa,C112,4,35.0
+1404,2026-10-22,concluido,Livros,C083,3,70.0
+1405,2026-10-24,cancelado,Casa,C058,3,80.0
+1406,2026-10-25,Concluido ,Moda,C125,4,90.0
+1407,2026-10-25,concluido,Casa,C056,3,80.0
+1408,2026-10-26,concluido,Eletronicos,C107,4,350.0
+1409,2026-10-26,concluido,Livros,C070,1,45.0
+1410,2026-10-28,concluido,Eletronicos,C004,2,350.0
+1411,2026-10-28,paid,Eletronicos,C080,1,120.0
+1412,2026-10-28,paid,Eletronicos,C008,1,900.0
+1413,2026-10-29,cancelado,Casa,C140,2,35.0
+1414,2026-10-30,cancelado,Eletronicos,C091,1,120.0
+1415,2026-10-31,cancelado,Eletronicos,C056,2,350.0
+1416,2026-10-31,cancelado,Moda,C073,2,90.0
+1417,2026-11-01,concluido,Livros,C093,3,45.0
+1418,2026-11-01,concluido,Eletronicos,C040,4,900.0
+1419,2026-11-02,concluido,Casa,C044,4,35.0
+1420,2026-11-02,concluido,Moda,C063,2,40.0
+1421,2026-11-03,concluido,Livros,C039,2,45.0
+1422,2026-11-04,paid,Moda,C114,4,180.0
+1423,2026-11-04,Concluido ,Livros,C016,1,45.0
+1424,2026-11-04,concluido,Moda,C124,3,90.0
+1425,2026-11-05,concluido,Casa,C053,2,80.0
+1426,2026-11-05,concluido,Eletronicos,C085,1,900.0
+1427,2026-11-06,concluido,Livros,C024,3,45.0
+1428,2026-11-06,paid,Livros,C058,2,70.0
+1429,2026-11-06,concluido,Eletronicos,C114,1,900.0
+1430,2026-11-06,Concluido ,Moda,C041,3,40.0
+1431,2026-11-07,concluido,Eletronicos,C020,1,120.0
+1432,2026-11-07,concluido,Moda,C079,3,180.0
+1433,2026-11-09,concluido,Livros,C025,1,25.0
+1434,2026-11-10,paid,Eletronicos,C048,2,350.0
+1435,2026-11-11,paid,Casa,C068,4,35.0
+1436,2026-11-12,concluido,Eletronicos,C085,1,350.0
+1437,2026-11-14,cancelado,Moda,C096,4,40.0
+1438,2026-11-15,concluido,Livros,C102,3,45.0
+1439,2026-11-16,cancelado,Eletronicos,C127,4,900.0
+1440,2026-11-17,concluido,Casa,C010,1,150.0
+1441,2026-11-17,concluido,Livros,C055,3,70.0
+1442,2026-11-18,paid,Casa,C001,4,35.0
+1443,2026-11-20,concluido,Eletronicos,C002,4,350.0
+1444,2026-11-22,concluido,Casa,C032,1,35.0
+1445,2026-11-23,concluido,Moda,C090,4,180.0
+1446,2026-11-24,concluido,Moda,C135,1,180.0
+1447,2026-11-25,Concluido ,Casa,C117,3,35.0
+1448,2026-11-28,paid,Livros,C097,2,45.0
+1449,2026-11-28,paid,Moda,C117,3,90.0
+1450,2026-11-29,concluido,Casa,C026,3,80.0
+1451,2026-11-30,concluido,Livros,C126,1,45.0
+1452,2026-11-30,concluido,Livros,C134,3,25.0
+1453,2026-12-01,concluido,Casa,C015,4,80.0
+1454,2026-12-01,concluido,Eletronicos,C071,2,350.0
+1455,2026-12-01,cancelado,Moda,C125,2,180.0
+1456,2026-12-02,cancelado,Moda,C072,4,180.0
+1457,2026-12-02,paid,Eletronicos,C127,1,900.0
+1458,2026-12-02,concluido,Moda,C141,2,40.0
+1459,2026-12-03,concluido,Livros,C072,3,70.0
+1460,2026-12-03,concluido,Eletronicos,C009,2,350.0
+1461,2026-12-03,concluido,Moda,C052,4,90.0
+1462,2026-12-04,concluido,Eletronicos,C033,2,900.0
+1463,2026-12-05,concluido,Moda,C072,4,180.0
+1464,2026-12-06,concluido,Casa,C088,1,35.0
+1465,2026-12-07,cancelado,Eletronicos,C070,3,350.0
+1466,2026-12-07,concluido,Livros,C030,3,70.0
+1467,2026-12-07,cancelado,Eletronicos,C046,1,350.0
+1468,2026-12-09,concluido,Moda,C102,1,40.0
+1469,2026-12-11,concluido,Eletronicos,C005,3,350.0
+1470,2026-12-11,concluido,Livros,C033,3,70.0
+1471,2026-12-12,concluido,Moda,C134,3,40.0
+1472,2026-12-12,concluido,Livros,C015,1,70.0
+1473,2026-12-12,concluido,Casa,C063,3,150.0
+1474,2026-12-12,cancelado,Casa,C032,4,150.0
+1475,2026-12-12,concluido,Moda,C016,1,40.0
+1476,2026-12-13,Concluido ,Livros,C064,2,25.0
+1477,2026-12-13,concluido,Livros,C079,2,45.0
+1478,2026-12-16,concluido,Eletronicos,C027,4,350.0
+1479,2026-12-16,concluido,Moda,C012,2,90.0
+1480,2026-12-16,concluido,Eletronicos,C021,2,900.0
+1481,2026-12-16,cancelado,Casa,C098,3,150.0
+1482,2026-12-16,paid,Livros,C130,1,25.0
+1483,2026-12-17,Concluido ,Casa,C028,4,150.0
+1484,2026-12-17,concluido,Livros,C049,4,25.0
+1485,2026-12-17,concluido,Casa,C052,3,80.0
+1486,2026-12-18,cancelado,Eletronicos,C055,3,120.0
+1487,2026-12-19,concluido,Casa,C037,3,80.0
+1488,2026-12-19,concluido,Moda,C009,4,180.0
+1489,2026-12-20,concluido,Livros,C079,4,45.0
+1490,2026-12-21,paid,Moda,C054,2,180.0
+1491,2026-12-23,Concluido ,Livros,C052,2,25.0
+1492,2026-12-23,paid,Livros,C040,3,45.0
+1493,2026-12-23,paid,Livros,C140,1,45.0
+1494,2026-12-23,concluido,Moda,C092,4,180.0
+1495,2026-12-25,cancelado,Casa,C063,4,150.0
+1496,2026-12-26,concluido,Casa,C031,3,80.0
+1497,2026-12-29,Concluido ,Eletronicos,C121,2,120.0
+1498,2026-12-29,concluido,Casa,C134,2,80.0
+1499,2026-12-29,cancelado,Livros,C005,2,25.0
+1500,2026-12-30,concluido,Casa,C140,3,80.0
+1305,2026-08-13,concluido,Moda,C138,1,40.0
+1341,2026-09-07,concluido,Moda,C064,2,90.0
+1048,2026-02-04,concluido,Livros,C080,3,70.0
+1068,2026-02-17,concluido,Casa,C137,3,150.0
+1480,2026-12-16,concluido,Eletronicos,C021,2,900.0
+1486,2026-12-18,cancelado,Eletronicos,C055,3,120.0
+1311,2026-08-18,concluido,Moda,C043,3,90.0
+1032,2026-01-23,Concluido ,Eletronicos,C027,4,120.0
+1250,2026-07-10,paid,Eletronicos,C064,4,350.0
+1091,2026-02-27,cancelado,Casa,C134,1,80.0
